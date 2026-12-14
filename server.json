@@ -1,0 +1,35 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "dev.byke/byke",
+  "title": "byke",
+  "description": "AI agents that read the web: search, read any page as Markdown, call APIs, build and run agents.",
+  "version": "1.0.1",
+  "websiteUrl": "https://www.byke.dev/mcp",
+  "repository": {
+    "url": "https://github.com/byke-project/mcp",
+    "source": "github"
+  },
+  "icons": [
+    {
+      "src": "https://www.byke.dev/logo-512.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "512x512"
+      ]
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://api.byke.dev/mcp",
+      "headers": [
+        {
+          "name": "Authorization",
+          "description": "Bearer followed by your byke API key (free at www.byke.dev). Clients that sign in with OAuth need no header.",
+          "isRequired": false,
+          "isSecret": true
+        }
+      ]
+    }
+  ]
+}
