@@ -54,7 +54,7 @@ claude mcp add --transport http byke https://api.byke.dev/mcp \
 
 ## Tools
 
-55 tools. Each one carries read-only and destructive hints, so your client can tell a read from a write.
+59 tools. Each one carries read-only and destructive hints, so your client can tell a read from a write.
 
 **The web**
 
@@ -78,6 +78,9 @@ claude mcp add --transport http byke https://api.byke.dev/mcp \
 `test_connector`, `list_connections`, `connect`, `bind_connection`
 
 **Models:** `list_llm_providers`, `list_llm_models`
+
+**Packs** (agents and connectors grouped, exported and posted as one): `list_packs`, `get_pack`, `save_pack`,
+`delete_pack`
 
 **Marketplace and bundles:** `list_marketplace`, `get_listing`, `install_listing`, `post_listing`, `my_listings`,
 `export_bundle`, `import_bundle`
