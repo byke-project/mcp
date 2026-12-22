@@ -98,8 +98,8 @@ The full reference, with each tool's arguments and answers: https://www.byke.dev
 ## What it costs
 
 - **Free:** connecting and listing the tools.
-- **A tool call** costs what the same call costs from byke's API: a search 2 credits, a page 1 to 20 by how it was
-  read, a screenshot 10 more.
+- **A tool call** costs what the same call costs from byke's API: a search 2 credits (0 on tynnex, byke's own index),
+  a page 1 to 20 by how it was read, a screenshot 10 more.
 - **Failed calls** are free.
 - **The demo:** byke is a free demo. You get 5,000 credits to start, topped back up to 2,000 a month, no card.
   See https://www.byke.dev/pricing.
